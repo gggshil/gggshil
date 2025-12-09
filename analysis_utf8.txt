@@ -1,0 +1,46 @@
+﻿Analyzing FLUTTER PORTFOLIO - Copy...                           
+
+  error - Too many positional arguments: 0 expected, but 2 found - lib\main.dart:29:1 - extra_positional_arguments_could_be_named
+  error - Undefined name 'import' - lib\main.dart:29:1 - undefined_identifier
+  error - Expected to find ',' - lib\main.dart:29:8 - expected_token
+  error - Expected to find ')' - lib\main.dart:29:39 - expected_token
+warning - Dead code - lib\main.dart:30:1 - dead_code
+  error - Expected to find ';' - lib\main.dart:30:1 - expected_token
+  error - Undefined name 'import' - lib\main.dart:30:1 - undefined_identifier
+  error - Expected to find ';' - lib\main.dart:31:1 - expected_token
+  error - Undefined name 'import' - lib\main.dart:31:1 - undefined_identifier
+  error - Expected to find ';' - lib\main.dart:32:1 - expected_token
+  error - Undefined name 'import' - lib\main.dart:32:1 - undefined_identifier
+  error - Expected to find ';' - lib\main.dart:33:1 - expected_token
+  error - Undefined name 'import' - lib\main.dart:33:1 - undefined_identifier
+warning - The declaration 'main' isn't referenced - lib\main.dart:35:6 - unused_element
+  error - 'class' can't be used as an identifier because it's a keyword - lib\main.dart:44:1 - expected_identifier_but_got_keyword
+  error - Expected a statement - lib\main.dart:44:1 - missing_statement
+  error - Expected to find ';' - lib\main.dart:44:1 - expected_token
+  error - Undefined name 'class' - lib\main.dart:44:1 - undefined_identifier
+  error - Expected to find ';' - lib\main.dart:44:7 - expected_token
+  error - 'extends' can't be used as an identifier because it's a keyword - lib\main.dart:44:13 - expected_identifier_but_got_keyword
+  error - Expected a statement - lib\main.dart:44:13 - missing_statement
+  error - Expected to find ';' - lib\main.dart:44:13 - expected_token
+  error - Undefined name 'extends' - lib\main.dart:44:13 - undefined_identifier
+  error - Expected to find ';' - lib\main.dart:44:21 - expected_token
+  error - Too many positional arguments: 0 expected, but 1 found - lib\main.dart:45:15 - extra_positional_arguments_could_be_named
+  error - Invalid constant value - lib\main.dart:45:16 - invalid_constant
+warning - The declaration 'build' isn't referenced - lib\main.dart:48:10 - unused_element
+  error - Expected to find '}' - lib\main.dart:78:1 - expected_token
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\about_section.dart:31:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\animated_background.dart:147:31 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\animated_background.dart:156:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\animated_background.dart:157:23 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\animated_background.dart:158:25 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\animated_background.dart:173:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\contact_section.dart:34:66 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\footer.dart:9:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\hero_section.dart:46:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\projects_section.dart:73:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\projects_section.dart:75:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\projects_section.dart:78:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\projects_section.dart:89:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\projects_section.dart:100:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\skills_section.dart:55:37 - deprecated_member_use
+
