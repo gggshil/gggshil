@@ -3,6 +3,10 @@ import 'package:provider/provider.dart';
 import 'pages/home_page.dart';
 import 'theme/theme_provider.dart';
 import 'theme/app_colors.dart';
+import 'dart:ui' as ui;
+import 'dart:html' as html;
+
+
 
 void main() {
   runApp(

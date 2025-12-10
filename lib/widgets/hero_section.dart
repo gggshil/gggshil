@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:mohamed_jishil/widgets/projects_section.dart';
 import '../theme/app_colors.dart';
+import 'dart:html' as html;
+
 
 class HeroSection extends StatelessWidget {
   const HeroSection({super.key});
@@ -50,7 +52,10 @@ class HeroSection extends StatelessWidget {
           const SizedBox(height: 30),
           ElevatedButton(
             onPressed: () {
-              
+html.window.open(
+      "https://drive.google.com/file/d/14sGBVzIhRugMZ6APhjEi7CrxogsPJOcg/view",
+      "_blank",
+    );              // html.window.open("https://drive.google.com/drive/u/0/my-drive", "MOHAMED_JISHIL_FLUTTER.pdf");
             },
             style: ElevatedButton.styleFrom(
               padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 20),
@@ -60,7 +65,7 @@ class HeroSection extends StatelessWidget {
                 borderRadius: BorderRadius.circular(12),
               ),
             ),
-            child: const Text('View My Work'),
+            child: const Text('RESUME'),
           ).animate().fade(delay: 700.ms).scale(),
         ],
       ),
