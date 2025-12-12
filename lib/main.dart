@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
 import 'pages/home_page.dart';
 import 'theme/theme_provider.dart';
@@ -31,20 +32,50 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: AppColors.primary, brightness: Brightness.dark),
         useMaterial3: true,
         scaffoldBackgroundColor: Colors.transparent, // AnimatedBackground handles this
-        textTheme: const TextTheme(
-          bodyMedium: TextStyle(color: AppColors.text),
-          bodyLarge: TextStyle(color: AppColors.text),
-          titleLarge: TextStyle(color: AppColors.text),
+        textTheme: GoogleFonts.outfitTextTheme(
+          Theme.of(context).textTheme,
+        ).copyWith(
+          displayLarge: GoogleFonts.outfit(
+            color: AppColors.text,
+            fontWeight: FontWeight.bold,
+          ),
+          bodyMedium: GoogleFonts.outfit(
+            color: AppColors.text,
+            fontWeight: FontWeight.w500, // Slightly bolder for "somemore bold"
+          ),
+          bodyLarge: GoogleFonts.outfit(
+            color: AppColors.text,
+            fontWeight: FontWeight.w600,
+          ),
+          titleLarge: GoogleFonts.outfit(
+            color: AppColors.text,
+            fontWeight: FontWeight.bold,
+          ),
         ),
       ),
       darkTheme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: AppColors.primary, brightness: Brightness.dark),
         useMaterial3: true,
         scaffoldBackgroundColor: Colors.transparent,
-        textTheme: const TextTheme(
-          bodyMedium: TextStyle(color: AppColors.text),
-          bodyLarge: TextStyle(color: AppColors.text),
-          titleLarge: TextStyle(color: AppColors.text),
+        textTheme: GoogleFonts.outfitTextTheme(
+          Theme.of(context).textTheme,
+        ).apply(bodyColor: AppColors.text, displayColor: AppColors.text).copyWith(
+             displayLarge: GoogleFonts.outfit(
+            color: AppColors.text,
+            fontWeight: FontWeight.bold,
+          ),
+          bodyMedium: GoogleFonts.outfit(
+            color: AppColors.text,
+            fontWeight: FontWeight.w500,
+          ),
+          bodyLarge: GoogleFonts.outfit(
+            color: AppColors.text,
+            fontWeight: FontWeight.w600,
+          ),
+           titleLarge: GoogleFonts.outfit(
+            color: AppColors.text,
+            fontWeight: FontWeight.bold,
+          ),
         ),
       ),
       home: const HomePage(),

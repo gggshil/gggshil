@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:flutter_animate/flutter_animate.dart';
+import 'antigravity_reveal.dart';
 import '../theme/app_colors.dart';
 
 class ProjectsSection extends StatelessWidget {
@@ -8,44 +8,65 @@ class ProjectsSection extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(vertical: 80, horizontal: 40),
-      color: Colors.transparent,
-      child: Column(
-        children: [
-          Text(
-            'Projects',
-            style: TextStyle(
-              fontSize: 32,
-              fontWeight: FontWeight.bold,
-              color: AppColors.text,
+    return ConstrainedBox(
+      constraints: BoxConstraints(minHeight: MediaQuery.of(context).size.height),
+      child: Center(
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 40),
+          color: Colors.transparent,
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+          AntigravityReveal(
+            direction: AntigravityDirection.left,
+            child: Text(
+              'Projects',
+              style: TextStyle(
+                fontSize: 32,
+                fontWeight: FontWeight.bold,
+                color: AppColors.text,
+              ),
             ),
-          ).animate().fade().slideY(),
+          ),
           const SizedBox(height: 40),
           Wrap(
             spacing: 30,
             runSpacing: 30,
             alignment: WrapAlignment.center,
             children: [
-              _ProjectCard(
-                title: 'Project 1',
-                description: 'A brief description of Project 1.',
-                url: 'https://github.com',
+              AntigravityReveal(
+                style: AntigravityStyle.fadeScale, 
+                delay: const Duration(milliseconds: 0),
+                child: _ProjectCard(
+                  title: 'Project 1',
+                  description: 'A brief description of Project 1.',
+                  url: 'https://github.com',
+                ),
               ),
-              _ProjectCard(
-                title: 'Project 2',
-                description: 'A brief description of Project 2.',
-                url: 'https://github.com',
+              AntigravityReveal(
+                style: AntigravityStyle.fadeScale,
+                delay: const Duration(milliseconds: 200),
+                child: _ProjectCard(
+                  title: 'Project 2',
+                  description: 'A brief description of Project 2.',
+                  url: 'https://github.com',
+                ),
               ),
-              _ProjectCard(
-                title: 'Project 3',
-                description: 'A brief description of Project 3.',
-                url: 'https://github.com',
+              AntigravityReveal(
+                style: AntigravityStyle.fadeScale,
+                delay: const Duration(milliseconds: 400),
+                child: _ProjectCard(
+                  title: 'Project 3',
+                  description: 'A brief description of Project 3.',
+                  url: 'https://github.com',
+                ),
               ),
-            ].animate(interval: 200.ms).fade().slideY(begin: 0.2, end: 0),
+            ],
           ),
         ],
+          ),
       ),
+    ),
     );
   }
 }
